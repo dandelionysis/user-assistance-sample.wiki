@@ -7,3 +7,5 @@ here is my documentation
 
 | a | b | c |
 --- | --- | ---
+
+![big bird](https://github.com/dandelionysis/user-assistance-sample/blob/main/westi.png)
