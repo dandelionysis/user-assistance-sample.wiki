@@ -9,3 +9,5 @@ here is my documentation
 --- | --- | ---
 
 ![big bird](https://github.com/dandelionysis/user-assistance-sample/blob/main/westi.png)
+
+[dnyag84@gmail.com](mailto:dnyaga84@gmail.com)
